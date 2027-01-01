@@ -146,14 +146,8 @@ git clone https://github.com/Jackywxsz/Jacky-illustration.git ~/.codex/skills/ja
     <tr><td align="left"><a href="https://motioncool.dev/zh"><strong>MotionCool</strong></a> · <a href="https://github.com/Jackywxsz/motioncool">GitHub</a></td><td align="left">讲解动画 Agent Skill：6 款开源免费 + 8 款 Pro 画风，把口播稿做成无水印动画视频</td></tr>
     <tr><td align="left"><a href="https://github.com/Jackywxsz/DSH-Creator">DSH-Creator</a> · <a href="https://github.com/Jackywxsz/Jacky-mdflow">Jacky-mdflow</a></td><td align="left">本地内容创作工作台与 Obsidian 多平台排版插件</td></tr>
     <tr><td align="left"><a href="https://x.com/Jackywxsz">X / Twitter（@Jackywxsz）</a></td><td align="left">关注开源工具上新与 AI 视觉实战动态</td></tr>
-    <tr><td align="left">微信 <strong>jackywxsz</strong></td><td align="left">备注 <strong>纸蓝图解</strong>，交流使用、了解无限生长星球或咨询品牌视觉定制</td></tr>
   </tbody>
 </table>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Jackywxsz/Jackywxsz/main/assets/wechat-qr.png" width="180" alt="Jacky 的微信二维码"><br>
-  扫码加微信 <code>jackywxsz</code>（备注 <strong>纸蓝图解</strong>，交流使用或加入无限生长星球）
-</p>
 
 ## 致谢与授权
 
