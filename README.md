@@ -132,6 +132,29 @@ git clone https://github.com/Jackywxsz/Jacky-illustration.git ~/.codex/skills/ja
 - 不虚构事实、日期、引用、来源、品牌、Logo、指标或成功状态。
 - 图像模型生成的中文和数据仍需人工复核，尤其是高密度信息可视化。
 
+## 更多工具与联系
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="300" align="left">入口</th>
+      <th width="920" align="left">说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td align="left"><a href="https://www.jackywxsz.club"><strong>AI 无限生长星球</strong></a></td><td align="left">Jacky 个人官网：深度教程、视觉表达工作流与会员社群</td></tr>
+    <tr><td align="left"><a href="https://motioncool.dev/zh"><strong>MotionCool</strong></a> · <a href="https://github.com/Jackywxsz/motioncool">GitHub</a></td><td align="left">讲解动画 Agent Skill：6 款开源免费 + 8 款 Pro 画风，把口播稿做成无水印动画视频</td></tr>
+    <tr><td align="left"><a href="https://github.com/Jackywxsz/DSH-Creator">DSH-Creator</a> · <a href="https://github.com/Jackywxsz/Jacky-mdflow">Jacky-mdflow</a></td><td align="left">本地内容创作工作台与 Obsidian 多平台排版插件</td></tr>
+    <tr><td align="left"><a href="https://x.com/Jackywxsz">X / Twitter（@Jackywxsz）</a></td><td align="left">关注开源工具上新与 AI 视觉实战动态</td></tr>
+    <tr><td align="left">微信 <strong>jackywxsz</strong></td><td align="left">备注 <strong>纸蓝图解</strong>，交流使用、了解无限生长星球或咨询品牌视觉定制</td></tr>
+  </tbody>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jackywxsz/Jackywxsz/main/assets/wechat-qr.png" width="180" alt="Jacky 的微信二维码"><br>
+  扫码加微信 <code>jackywxsz</code>（备注 <strong>纸蓝图解</strong>，交流使用或加入无限生长星球）
+</p>
+
 ## 致谢与授权
 
 内容建模与信息结构方法受到 Ian 的 [Ian Xiaohei Scenes](https://github.com/helloianneo/ian-xiaohei-scenes) 和 [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 启发，两项上游项目均采用 MIT License。完整归属与适配说明见 [`NOTICE.md`](./NOTICE.md)。
